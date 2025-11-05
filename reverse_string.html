@@ -1,0 +1,19 @@
+<html>
+    <head>
+        <title>Reverse a string</title>
+    </head>
+
+    <body>
+        <script>
+            let result = "";
+            const string = prompt("Enter a string");
+
+            for(let i = string.length-1; i >= 0; i--){
+                result += string[i];
+            }
+
+            document.write(result == string);
+
+        </script>
+    </body>
+</html>

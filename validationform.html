@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Form Validation</title>
+
+<style>
+    form {
+        width: 400px;
+        margin: auto;
+        text-align: center;
+        font-family: Arial;
+    }
+    .button {
+        padding: 10px 20px;
+        background: gray;
+        color: white;
+        border: none;
+        cursor: pointer;
+    }
+</style>
+
+</head>
+<body>
+
+<h2 style="text-align:center; color:gray;">Registration Form</h2>
+
+<form onsubmit="return validateForm();">
+
+    <label><b>Name:</b></label><br>
+    <input type="text" id="name" required><br><br>
+
+    <label><b>Mobile No:</b></label><br>
+    <input type="text" id="phone" required><br><br>
+
+    <label><b>Email:</b></label><br>
+    <input type="text" id="email" required><br><br>
+
+    <input type="submit" value="Submit" class="button">
+    <input type="reset" value="Reset" class="button">
+
+</form>
+
+<script>
+function validateForm() {
+
+    let name = document.getElementById("name").value;
+    let phone = document.getElementById("phone").value;
+    let email = document.getElementById("email").value;
+
+    let regName = /^[A-Za-z ]+$/;
+    let regPhone = /^\d{10}$/;
+    let regEmail = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+
+    if (!regName.test(name)) {
+        alert("Enter a valid name (letters only)");
+        return false;
+    }
+    if (!regPhone.test(phone)) {
+        alert("Enter a valid 10-digit mobile number");
+        return false;
+    }
+    if (!regEmail.test(email)) {
+        alert("Enter a valid email");
+        return false;
+    }
+
+    alert("Registration Successful!");
+    return true;
+}
+</script>
+
+</body>
+</html>

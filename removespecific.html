@@ -1,0 +1,31 @@
+<html>
+    <body>
+        <script>
+            let array = ["Arjun", "Ronit", "Akshada", "Sphurti"];
+            const ind = array.indexOf("ronit");
+
+            // to slice out something
+            if(ind > -1){
+                array.splice(ind, 1);
+            }
+
+            document.write(array,`<br>`);
+
+            // to check if something is there
+            const hasvalue = array.includes("Arjun");
+
+            if(hasvalue){
+                document.write("value present!", `<br>`);
+            }
+            else{
+                document.write("value absent!", `<br>`);
+            }
+
+            // to empty an array
+            document.write("length of array: ", array.length, `<br>`);
+            array = [];
+            document.write("length of array: ", array.length, `<br><br>`);
+
+        </script>
+    </body>
+</html>

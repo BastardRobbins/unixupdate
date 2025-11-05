@@ -1,0 +1,39 @@
+<html>
+    <body>
+        <script>
+            const string1 = "Javascript Program";
+            const string2 = "javascript program";
+
+            // using toUpperCase()
+            const result = string1.toUpperCase() === string2.toUpperCase();
+
+            if(result){
+                document.write("Strings are same");
+            }
+            else{
+                document.write("Strings are not similar");
+            }
+
+            // using RegExp()
+            const pattern = new RegExp(string1, "gi");
+
+            if(pattern.test(string2)){
+                document.write("Strings are same");
+            }
+            else{
+                document.write("Strings are not same");
+            }
+
+            // usig localeCompare()
+            const result2 = string1.localeCompare(string2, undefined, {sensitivity:'base'});
+
+            if(result2 == 0){
+                document.write("Strings are similar");
+            }else{
+                document.write("Strings are not similar");
+            }
+
+
+        </script>
+    </body>
+</html>

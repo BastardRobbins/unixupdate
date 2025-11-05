@@ -1,0 +1,25 @@
+<html>
+    <head>
+        <title>
+            Area of circle
+        </title>
+    </head>
+    <body>
+        <h3>
+            To find area of a circle
+        </h3>
+
+        <script>
+            let r, area;
+            let pi = Math.PI;
+            function areaCircle(r){
+                return (pi * r * r);
+            }
+
+            r = parseInt(prompt("Enter the radius"));
+            area = areaCircle(r);
+
+            document.write("area of circle is", area);
+        </script>
+    </body>
+</html>
